@@ -58,7 +58,7 @@
     },
     {
       "matchPackageNames": ["/\\bhk\\b/"],
-      "groupName": "hk"
+      "groupName": "hk-group"
     },
     {
       "matchPackageNames": ["/\\beslint\\b/"],
@@ -110,7 +110,7 @@
       ],
       "datasourceTemplate": "github-tags",
       "packageNameTemplate": "iiiii7d/hk",
-      "minimumReleaseAge": "3 days"
+      "minimumReleaseAge": "0 days"
     }
   ],
   "lockFileMaintenance": {
