@@ -29,7 +29,6 @@
       "automerge": true
     },
     {
-      "matchCategories": ["ci"],
       "matchPackageNames": ["iiiii7d/hk"],
       "minimumReleaseAge": "0 days"
     },
