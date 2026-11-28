@@ -109,7 +109,8 @@
         "(?:amends|import) \"package://github\\.com/iiiii7d/hk/releases/download/v(.+?)/hk@(?<currentValue>.+?)#/.*?\\.pkl\""
       ],
       "datasourceTemplate": "github-tags",
-      "packageNameTemplate": "iiiii7d/hk"
+      "packageNameTemplate": "iiiii7d/hk",
+      "minimumReleaseAge": "3 days"
     }
   ],
   "lockFileMaintenance": {
