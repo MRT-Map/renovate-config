@@ -30,7 +30,7 @@
     },
     {
       "matchCategories": ["ci"],
-      "matchDepNames": ["iiiii7d/hk"],
+      "matchPackageNames": ["iiiii7d/hk"],
       "minimumReleaseAge": "0 days"
     },
     {
@@ -110,7 +110,6 @@
       ],
       "datasourceTemplate": "github-tags",
       "packageNameTemplate": "iiiii7d/hk",
-      "minimumReleaseAge": "0 days"
     }
   ],
   "lockFileMaintenance": {
